@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "title": "Where Art Meets",
+    "highlight": "Innovation",
+    "description": "Experience art that inspires, challenges and connects. Where creativity knows no boundaries.",
+    "image": "images/hero.jpg"
+  },
+
+  "about": {
+    "text": "Founded in 2015, NOIR Gallery is a contemporary art space dedicated to showcasing innovative works from emerging and established artists around the world.",
+    "image": "images/about.jpg"
+  },
+
+  "mission": [
+    {
+      "title": "Discover",
+      "description": "We seek out visionary artists and diverse works."
+    },
+    {
+      "title": "Connect",
+      "description": "Creating meaningful connections between artists and audiences."
+    },
+    {
+      "title": "Inspire",
+      "description": "Creating transformative experiences through art."
+    }
+  ]
+}
